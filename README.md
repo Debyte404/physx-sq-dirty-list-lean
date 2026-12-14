@@ -4,6 +4,9 @@ Lean 4 model of the PhysX scene-query dirty list
 (`physx/source/scenequery/src/SqManager.cpp`), used for the PR
 "Make scene-query dirty-list removal O(1)".
 
+PhysX issue: [#614](https://github.com/NVIDIA-Omniverse/PhysX/issues/614)  
+PhysX PR: [#615](https://github.com/NVIDIA-Omniverse/PhysX/pull/615)
+
 The file is self-contained (`import Std`, no Mathlib) and has no `sorry`.
 
 ## Build
