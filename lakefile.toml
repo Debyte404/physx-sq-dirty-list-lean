@@ -1,0 +1,10 @@
+name = "physx-sq-lean"
+version = "0.1.0"
+defaultTargets = ["PhysXSq"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "PhysXSq"
